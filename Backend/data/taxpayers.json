@@ -1,0 +1,24 @@
+[
+  {
+    "tin": "5000",
+    "username": "zen",
+    "password": "123aA@1",
+    "firstName": "RIYAN",
+    "lastName": "SHUVO",
+    "gender": "Male",
+    "dateOfBirth": "2001-11-16",
+    "address": {
+      "houseNo": "123",
+      "street": "TV ROAD",
+      "city": "Dhaka",
+      "zipCode": "1219"
+    },
+    "taxZone": "Dhaka North - Dhaka",
+    "phones": {
+      "primary": "01312345678",
+      "secondary": "01234567891",
+      "emergency": ""
+    },
+    "createdAt": "2026-01-16T21:09:27.599Z"
+  }
+]

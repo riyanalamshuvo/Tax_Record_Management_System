@@ -1,0 +1,32 @@
+[
+  {
+    "employeeId": "1001",
+    "firstName": "Karim",
+    "lastName": "Ahmed",
+    "rank": "Commissioner",
+    "branch": "Agrabad,Gulshan",
+    "address": {
+      "street": "305-tv road, Rampura",
+      "city": "Dhaka",
+      "zipCode": "1219"
+    },
+    "password": "123aA@1",
+    "status": "pending_approval",
+    "createdAt": "2026-01-16T21:15:24.779Z"
+  },
+  {
+    "employeeId": "1002",
+    "firstName": "Rohim",
+    "lastName": "khan",
+    "rank": "Inspector",
+    "branch": "Banani",
+    "address": {
+      "street": "307-tv road, Rampura",
+      "city": "Dhaka",
+      "zipCode": "1219"
+    },
+    "password": "123aA@1",
+    "status": "pending_approval",
+    "createdAt": "2026-01-16T21:18:13.674Z"
+  }
+]
